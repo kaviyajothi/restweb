@@ -1,0 +1,93 @@
+
+{% extends 'restaurant/base.html' %}
+{% load static %}
+
+{% block content %}
+
+<section class="hero">
+    <div class="hero-content">
+        <p class="small-heading">WELCOME TO SPICE BLOOM</p>
+
+        <h2>Where Every Bite<br>
+        Tells a Story!</h2>
+
+        <p>
+            Experience the authentic taste of India.
+            Fresh ingredients, traditional recipes
+            and unforgettable flavours.
+        </p>
+
+        <a href="{% url 'menu' %}" class="main-button">
+            EXPLORE OUR MENU
+        </a>
+    </div>
+</section>
+
+<section class="welcome">
+    <h2>A Little Taste of Happiness</h2>
+    <p>
+        From traditional Indian favourites to
+        delicious specialities, we bring fresh
+        flavours and happiness to your table.
+    </p>
+</section>
+
+<section class="home-cards">
+
+    <div class="info-card">
+        <img src="{% static 'restaurant/images/special.jpg' %}"
+             alt="Indian food special">
+
+        <h2>Our Special Dishes</h2>
+
+        <p>
+            Discover our chef's special dishes
+            prepared with fresh ingredients
+            and traditional spices.
+        </p>
+
+        <a href="{% url 'menu' %}">Discover More →</a>
+    </div>
+
+    <div class="info-card">
+        <img src="{% static 'restaurant/images/dining.jpg' %}"
+             alt="Restaurant dining">
+
+        <h2>Dining Experience</h2>
+
+        <p>
+            Enjoy delicious meals in a warm,
+            peaceful and welcoming atmosphere
+            with your loved ones.
+        </p>
+
+        <a href="{% url 'contact' %}">Visit Us →</a>
+    </div>
+
+    <div class="info-card">
+        <img src="{% static 'restaurant/images/chef.jpg' %}"
+             alt="Our chef">
+
+        <h2>Opening Hours</h2>
+
+        <p>
+            Monday - Friday: 11 AM - 10 PM
+        </p>
+
+        <p>
+            Saturday: 11 AM - 11 PM
+        </p>
+
+        <p>
+            Sunday: 11 AM - 9 PM
+        </p>
+    </div>
+
+</section>
+
+<section class="quote-section">
+    <h2>Made with Love, Served with Happiness!</h2>
+    <p>Come hungry, leave happy.</p>
+</section>
+
+{% endblock %}

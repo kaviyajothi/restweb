@@ -1,0 +1,53 @@
+
+{% extends 'restaurant/base.html' %}
+{% load static %}
+
+{% block content %}
+
+<section class="page-title">
+    <p>THE PEOPLE BEHIND OUR SUCCESS</p>
+    <h1>Meet Our Team</h1>
+    <h3>Passionate people. Exceptional hospitality.</h3>
+</section>
+
+<section class="team-grid">
+
+    <div class="team-card">
+        <img src="{% static 'restaurant/images/person1.jpg' %}">
+        <h2>Arjun Kumar</h2>
+        <p>Restaurant Manager</p>
+    </div>
+
+    <div class="team-card">
+        <img src="{% static 'restaurant/images/person2.jpg' %}">
+        <h2>Priya Sharma</h2>
+        <p>Head Chef</p>
+    </div>
+
+    <div class="team-card">
+        <img src="{% static 'restaurant/images/person3.jpg' %}">
+        <h2>Rahul Kumar</h2>
+        <p>Assistant Chef</p>
+    </div>
+
+    <div class="team-card">
+        <img src="{% static 'restaurant/images/person4.jpg' %}">
+        <h2>Meena Devi</h2>
+        <p>Restaurant Supervisor</p>
+    </div>
+
+    <div class="team-card">
+        <img src="{% static 'restaurant/images/person5.jpg' %}">
+        <h2>Vijay Raj</h2>
+        <p>Customer Relations Manager</p>
+    </div>
+
+    <div class="team-card">
+        <img src="{% static 'restaurant/images/person6.jpg' %}">
+        <h2>Anitha Kumar</h2>
+        <p>Marketing Manager</p>
+    </div>
+
+</section>
+
+{% endblock %}

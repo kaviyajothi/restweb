@@ -1,0 +1,43 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spice Bloom | The Taste of Tradition</title>
+    <link rel="stylesheet" href="{% static 'restaurant/style.css' %}">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="logo">
+        <span class="logo-icon">✿</span>
+        <div>
+            <h1>SPICE BLOOM</h1>
+            <p>THE TASTE OF TRADITION</p>
+        </div>
+    </div>
+</header>
+
+<nav class="navbar">
+    <a href="{% url 'home' %}">Home</a>
+    <a href="{% url 'menu' %}">Our Menu</a>
+    <a href="{% url 'administration' %}">Administration</a>
+    <a href="{% url 'contact' %}">Contact Us</a>
+</nav>
+
+<main>
+    {% block content %}
+    {% endblock %}
+</main>
+
+<footer class="footer">
+    <h2>SPICE BLOOM</h2>
+    <p>Good food brings people together.</p>
+    <p>Designed by Kaviya Jothi J</p>
+    <p>© 2026 Spice Bloom. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

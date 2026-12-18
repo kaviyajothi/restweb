@@ -1,0 +1,101 @@
+
+{% extends 'restaurant/base.html' %}
+{% load static %}
+
+{% block content %}
+
+<section class="page-title">
+    <p>EXPLORE OUR FLAVOURS</p>
+    <h1>Our Delicious Menu</h1>
+    <h3>Freshly prepared. Beautifully served.</h3>
+</section>
+
+<section class="food-grid">
+
+    <div class="food-card">
+        <img src="{% static 'restaurant/images/biryani.jpg' %}">
+        <h2>Chicken Biryani</h2>
+        <p>Fragrant rice cooked with aromatic spices.</p>
+        <strong>₹220</strong>
+    </div>
+
+    <div class="food-card">
+        <img src="{% static 'restaurant/images/paneer.jpg' %}">
+        <h2>Paneer Butter Masala</h2>
+        <p>Soft paneer in creamy tomato gravy.</p>
+        <strong>₹190</strong>
+    </div>
+
+    <div class="food-card">
+        <img src="{% static 'restaurant/images/dosa.jpg' %}">
+        <h2>Masala Dosa</h2>
+        <p>Crispy dosa with delicious potato filling.</p>
+        <strong>₹100</strong>
+    </div>
+
+    <div class="food-card">
+        <img src="{% static 'restaurant/images/idli.jpg' %}">
+        <h2>Idli Sambar</h2>
+        <p>Soft idlis served with fresh sambar.</p>
+        <strong>₹70</strong>
+    </div>
+
+    <div class="food-card">
+        <img src="{% static 'restaurant/images/naan.jpg' %}">
+        <h2>Butter Naan</h2>
+        <p>Soft Indian bread with melted butter.</p>
+        <strong>₹60</strong>
+    </div>
+
+    <div class="food-card">
+        <img src="{% static 'restaurant/images/friedrice.jpg' %}">
+        <h2>Veg Fried Rice</h2>
+        <p>Rice tossed with fresh vegetables.</p>
+        <strong>₹140</strong>
+    </div>
+
+    <div class="food-card">
+        <img src="{% static 'restaurant/images/gobi.jpg' %}">
+        <h2>Gobi Manchurian</h2>
+        <p>Crispy cauliflower in spicy sauce.</p>
+        <strong>₹130</strong>
+    </div>
+
+    <div class="food-card">
+        <img src="{% static 'restaurant/images/pasta.jpg' %}">
+        <h2>White Sauce Pasta</h2>
+        <p>Creamy pasta with herbs and vegetables.</p>
+        <strong>₹180</strong>
+    </div>
+
+    <div class="food-card">
+        <img src="{% static 'restaurant/images/pizza.jpg' %}">
+        <h2>Margherita Pizza</h2>
+        <p>Classic pizza topped with cheese.</p>
+        <strong>₹210</strong>
+    </div>
+
+    <div class="food-card">
+        <img src="{% static 'restaurant/images/burger.jpg' %}">
+        <h2>Veg Burger</h2>
+        <p>Fresh vegetable patty with cheese.</p>
+        <strong>₹120</strong>
+    </div>
+
+    <div class="food-card">
+        <img src="{% static 'restaurant/images/gulabjamun.jpg' %}">
+        <h2>Gulab Jamun</h2>
+        <p>Soft sweet dumplings in sugar syrup.</p>
+        <strong>₹80</strong>
+    </div>
+
+    <div class="food-card">
+        <img src="{% static 'restaurant/images/icecream.jpg' %}">
+        <h2>Vanilla Ice Cream</h2>
+        <p>Delicious and creamy ice cream.</p>
+        <strong>₹90</strong>
+    </div>
+
+</section>
+
+{% endblock %}
