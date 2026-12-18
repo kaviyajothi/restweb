@@ -1,4 +1,4 @@
-<img width="1822" height="907" alt="Screenshot 2026-12-18 220852" src="https://github.com/user-attachments/assets/311fc1d0-8a57-45dc-8f88-a66def373644" /># Ex.07 Restaurant Website
+
 ## Date:18-12-2026
 
 ## AIM:
